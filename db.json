@@ -1,0 +1,46 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "My First Trip to Italy"
+    },
+    {
+      "id": 2,
+      "title": "Understanding JavaScript Closures"
+    },
+    {
+      "id": 3,
+      "title": "5 Tips for Healthy Eating"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "Wow, your photos from Venice are amazing! I’ve always wanted to go there.",
+      "postId": 1
+    },
+    {
+      "id": 2,
+      "body": "Thanks for explaining closures so clearly. I finally get it now!",
+      "postId": 2
+    },
+    {
+      "id": 3,
+      "body": "I tried your recipe for quinoa salad and it turned out great. Very tasty!",
+      "postId": 3
+    },
+    {
+      "id": 4,
+      "body": "I love the part about gondola rides! Makes me want to plan a trip soon.",
+      "postId": 1
+    },
+    {
+      "id": 5,
+      "body": "Could you also explain how closures work with async functions?",
+      "postId": 2
+    }
+  ],
+  "profile": {
+    "name": "travel_coder"
+  }
+}
